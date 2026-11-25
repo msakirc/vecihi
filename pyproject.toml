@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vecihi"
+version = "0.1.0"
+description = "Async web fetcher that escalates HTTP -> TLS fingerprint -> stealth -> headless browser when a site blocks it."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Sakir Cimen" }]
+keywords = ["web-scraping", "scraper", "anti-bot", "tls-fingerprint", "playwright", "asyncio", "kutai"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Framework :: AsyncIO",
+    "Topic :: Internet :: WWW/HTTP",
+]
+requires-python = ">=3.10"
+dependencies = ["aiohttp>=3.9.0"]
+
+[project.urls]
+Homepage = "https://github.com/msakirc/vecihi"
+Repository = "https://github.com/msakirc/vecihi"
+Monorepo = "https://github.com/msakirc/kutai/tree/main/packages/vecihi"
+
+[project.optional-dependencies]
+tls = ["curl_cffi>=0.7.0"]
+stealth = ["scrapling>=0.2.0"]
+all = ["curl_cffi>=0.7.0", "scrapling>=0.2.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
