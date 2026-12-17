@@ -7,7 +7,7 @@ name = "vecihi"
 version = "0.1.0"
 description = "Async web fetcher that escalates HTTP -> TLS fingerprint -> stealth -> headless browser when a site blocks it."
 readme = "README.md"
-license = "MIT"
+license = "LicenseRef-PolyForm-Strict-1.0.0"
 authors = [{ name = "Sakir Cimen" }]
 keywords = ["web-scraping", "scraper", "anti-bot", "tls-fingerprint", "playwright", "asyncio", "kutai"]
 classifiers = [
